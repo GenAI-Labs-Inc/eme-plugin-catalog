@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TestU streak policy per job role. id = jobrole id or `org`. -->
+<properties beanname="dataSearcher">
+  <property id="id" index="true" stored="true" editable="false" keyword="true"><name><language id="en">ID</language></name></property>
+  <property id="pausemaxdays" index="true" stored="true" editable="false" type="number" datatype="long"><name><language id="en">Max pause days</language><language id="es">Máximo de días de pausa</language></name></property>
+  <property id="pauseyeardays" index="true" stored="true" editable="false" type="number" datatype="long"><name><language id="en">Pause days per year</language><language id="es">Días de pausa al año</language></name></property>
+</properties>

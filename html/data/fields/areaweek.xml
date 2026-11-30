@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TestU area week counts (counts only, never names). id = <area>_<weekstart>; weekstart is an org-local yyyy-MM-dd string (not_analyzed). datatype="long" so blanks stay null. -->
+<properties beanname="dataSearcher">
+  <property id="id" index="true" stored="true" editable="false" keyword="true"><name><language id="en">ID</language></name></property>
+  <property id="area" index="true" stored="true" editable="false" keyword="true" indextype="not_analyzed"><name><language id="en">Area</language><language id="es">Área</language></name></property>
+  <property id="arealabel" index="true" stored="true" editable="false" keyword="true" indextype="not_analyzed"><name><language id="en">Area label</language><language id="es">Nombre del área</language></name></property>
+  <property id="weekstart" index="true" stored="true" editable="false" keyword="true" indextype="not_analyzed"><name><language id="en">Week start</language><language id="es">Inicio de semana</language></name></property>
+  <property id="activelearners" index="true" stored="true" editable="false" type="number" datatype="long"><name><language id="en">Active learners</language><language id="es">Aprendices activos</language></name></property>
+  <property id="metlearners" index="true" stored="true" editable="false" type="number" datatype="long"><name><language id="en">Learners who met the goal</language><language id="es">Aprendices que cumplieron</language></name></property>
+  <property id="percent" index="true" stored="true" editable="false" type="number" datatype="long"><name><language id="en">Percent</language><language id="es">Porcentaje</language></name></property>
+</properties>

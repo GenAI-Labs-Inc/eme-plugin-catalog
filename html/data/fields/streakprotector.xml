@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TestU streak protectors earned/used. id = <user>_<day>_<kind>; protectday is an org-local yyyy-MM-dd string (not_analyzed; `day` is a date elsewhere, so a distinct id). kind = earn|use. -->
+<properties beanname="dataSearcher">
+  <property id="id" index="true" stored="true" editable="false" keyword="true"><name><language id="en">ID</language></name></property>
+  <property id="user" index="true" stored="true" editable="false" type="list" listid="user"><name><language id="en">User</language><language id="es">Usuario</language></name></property>
+  <property id="protectday" index="true" stored="true" editable="false" keyword="true" indextype="not_analyzed"><name><language id="en">Protector day</language><language id="es">Día del protector</language></name></property>
+  <property id="kind" index="true" stored="true" editable="false" keyword="true" indextype="not_analyzed"><name><language id="en">Push kind</language><language id="es">Tipo de aviso</language></name></property>
+</properties>

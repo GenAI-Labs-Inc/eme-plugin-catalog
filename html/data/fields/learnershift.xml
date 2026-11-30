@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TestU learner shift pattern. id = <user>_<validfrom>; anchorday/validfrom are org-local yyyy-MM-dd strings (not_analyzed). -->
+<properties beanname="dataSearcher">
+  <property id="id" index="true" stored="true" editable="false" keyword="true"><name><language id="en">ID</language></name></property>
+  <property id="user" index="true" stored="true" editable="false" type="list" listid="user"><name><language id="en">User</language><language id="es">Usuario</language></name></property>
+  <property id="shiftpattern" index="true" stored="true" editable="false" type="list" listid="shiftpattern"><name><language id="en">Shift pattern</language><language id="es">Turno</language></name></property>
+  <property id="anchorday" index="true" stored="true" editable="false" keyword="true" indextype="not_analyzed"><name><language id="en">Anchor day</language><language id="es">Día ancla</language></name></property>
+  <property id="validfrom" index="true" stored="true" editable="false" keyword="true" indextype="not_analyzed"><name><language id="en">Valid from</language><language id="es">Vigente desde</language></name></property>
+</properties>

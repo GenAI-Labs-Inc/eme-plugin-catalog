@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TestU learner badges. id = <user>_<badgeid>. evidence is JSON text, not indexed. -->
+<properties beanname="dataSearcher">
+  <property id="id" index="true" stored="true" editable="false" keyword="true"><name><language id="en">ID</language></name></property>
+  <property id="user" index="true" stored="true" editable="false" type="list" listid="user"><name><language id="en">User</language><language id="es">Usuario</language></name></property>
+  <property id="badgeid" index="true" stored="true" editable="false" keyword="true" indextype="not_analyzed"><name><language id="en">Badge</language><language id="es">Insignia</language></name></property>
+  <property id="earnedat" index="true" stored="true" editable="false" type="date"><name><language id="en">Earned</language><language id="es">Obtenida</language></name></property>
+  <property id="evidence" index="false" stored="true" editable="false" type="text"><name><language id="en">Evidence</language><language id="es">Evidencia</language></name></property>
+  <property id="celebrated" index="true" stored="true" editable="false" type="boolean" datatype="boolean"><name><language id="en">Celebrated</language><language id="es">Celebrada</language></name></property>
+</properties>

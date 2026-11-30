@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- TestU streak pauses: a learner's paused day range (org-local yyyy-MM-dd strings, not_analyzed). reason = vacation|other. -->
+<properties beanname="dataSearcher">
+  <property id="id" index="true" stored="true" editable="false" keyword="true"><name><language id="en">ID</language></name></property>
+  <property id="user" index="true" stored="true" editable="false" type="list" listid="user"><name><language id="en">User</language><language id="es">Usuario</language></name></property>
+  <property id="startday" index="true" stored="true" editable="false" keyword="true" indextype="not_analyzed"><name><language id="en">Start day</language><language id="es">Día de inicio</language></name></property>
+  <property id="endday" index="true" stored="true" editable="false" keyword="true" indextype="not_analyzed"><name><language id="en">End day</language><language id="es">Día de fin</language></name></property>
+  <property id="pausereason" index="true" stored="true" editable="false" keyword="true" indextype="not_analyzed"><name><language id="en">Reason</language><language id="es">Motivo</language></name></property>
+  <property id="datecreated" index="true" stored="true" editable="false" type="date"><name><language id="en">Created</language><language id="es">Creado</language></name></property>
+</properties>
