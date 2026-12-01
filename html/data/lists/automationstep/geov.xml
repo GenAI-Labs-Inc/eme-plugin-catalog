@@ -1,9 +1,0 @@
-<records>
-
-  <data id="geov_sync_report" aiskill="geovSyncSkill" automationscenario="geov_sync" enabled="true">
-    <name>
-      <![CDATA[GeoVictoria: Download Attendance Excel]]>
-    </name>
-  </data>
-
-</records>
