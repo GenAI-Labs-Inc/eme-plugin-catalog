@@ -3,4 +3,6 @@
 <properties beanname="dataSearcher">
   <property id="competentmin" index="true" stored="true" editable="true" type="number" datatype="number"><name><language id="en">Competent from %</language><language id="es">Competente desde %</language></name></property>
   <property id="expertmin" index="true" stored="true" editable="true" type="number" datatype="number"><name><language id="en">Expert from %</language><language id="es">Experto desde %</language></name></property>
+  <!-- Forgetting model: admin-only flag; readiness scope "critical" alerts only on flagged topics. -->
+  <property id="critical" index="true" stored="true" editable="true" type="boolean" datatype="boolean"><name><language id="en">Critical</language><language id="es">Crítico</language></name></property>
 </properties>
