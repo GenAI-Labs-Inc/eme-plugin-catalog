@@ -23,4 +23,9 @@
   <!-- Learning engine v1: weighted mastery % and band (level = band). Topic rows have a blank componentsection. -->
   <property id="masterypercent" index="true" stored="true" editable="false" type="number" datatype="number"><name><language id="en">Mastery %</language><language id="es">Dominio %</language></name></property>
   <property id="band" index="true" stored="true" editable="false" type="list" listid="masterylevel"><name><language id="en">Band</language><language id="es">Banda</language></name></property>
+  <!-- Forgetting model (spec 2026-11-30): level today = earned level with recall applied; stored from deploy on, no backfill of past days. -->
+  <property id="percenttoday" index="true" stored="true" editable="false" type="number" datatype="number"><name><language id="en">Level today %</language><language id="es">Nivel hoy %</language></name></property>
+  <property id="bandtoday" index="true" stored="true" editable="false" type="list" listid="masterylevel"><name><language id="en">Level today</language><language id="es">Nivel hoy</language></name></property>
+  <property id="freshness" index="true" stored="true" editable="false" keyword="true" indextype="not_analyzed"><name><language id="en">Freshness</language><language id="es">Frescura</language></name></property>
+  <property id="forgettingk" index="true" stored="true" editable="false" type="number" datatype="double"><name><language id="en">Forgetting speed (k)</language><language id="es">Velocidad de olvido (k)</language></name></property>
 </properties>
