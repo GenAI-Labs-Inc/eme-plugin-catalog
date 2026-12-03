@@ -12,6 +12,14 @@ import org.openedit.users.UserSearcher
 public void init() {
 	//String useridA = context.getRequestParameter("copytoid"); //will be keept//
 	//String useridB = context.getRequestParameter("copyid"); //move from//
+
+	String useridA = "userA"; //will be keept//
+	String useridB = "userB";
+
+	if (useridA != null && useridB != null) {
+		merge(useridA, useridB);
+		return;
+	}
 	
 	MediaArchive archive = context.getPageValue("mediaarchive");
 	UserSearcher usersearch = archive.getSearcherManager().getSearcher("system","user");
