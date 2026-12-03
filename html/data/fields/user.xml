@@ -1,6 +1,6 @@
 <properties>
-	<property id="id" index="true" stored="true" keyword="true">Username</property>
-	<property id="name" index="true" stored="true" editable="false">Name</property>
+	<property id="id" index="true" keyword="true" stored="true">Username</property>
+	<property id="name" index="true" editable="false" stored="true">Name</property>
 
 	<property id="description" index="true" editable="false">
 		<name>
@@ -22,9 +22,8 @@
 	<property id="showeditor" stored="true" editable="true" datatype="boolean">Enable HTML editing</property>
 	<property id="notes" stored="true" index="true" editable="true">Notes</property>
 
-	<property id="groups" stored="true" index="true" type="list" viewtype="multiselect" listid="group"
-		editable="false">Groups</property>
-	<property id="firebasepassword" stored="true" index="true" editable="true">Firebase Password</property>
+	<property id="groups" index="true" editable="false" viewtype="multiselect" datatype="list" stored="true" listid="group">Groups</property>
+	<property id="firebasepassword" viewtype="password" index="true" editable="true" stored="true">Firebase Password</property>
 
 
 </properties>

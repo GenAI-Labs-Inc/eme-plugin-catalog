@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<records>
+
+   <!-- Guesses the goal from the recent team messages and asks the team to confirm or edit it -->
+   <data id="team_chat_create_goals_confirm" aiskill="chatGuessGoalSkill" automationscenario="team_chat_create_goals" enabled="true" agenttype="eventagent" processingmessage="Reading the conversation">
+      <name>
+         <![CDATA[Suggest Goal]]>
+      </name>
+   </data>
+
+   <data id="team_chat_create_goals_create" aiskill="chatCreateGoalSkill" automationscenario="team_chat_create_goals" runafter="team_chat_create_goals_confirm" enabled="true" agenttype="eventagent" processingmessage="Creating Goal">
+      <name>
+         <![CDATA[Create Goal]]>
+      </name>
+   </data>
+
+   <data id="team_chat_create_goals_tasks" aiskill="goalTaskCreationSkill" automationscenario="team_chat_create_goals" runafter="team_chat_create_goals_create" enabled="true" processingmessage="Creating Tasks">
+      <name>
+         <![CDATA[Create Tasks]]>
+      </name>
+   </data>
+
+</records>

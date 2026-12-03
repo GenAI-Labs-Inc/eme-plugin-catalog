@@ -158,7 +158,7 @@
       <language id="fr"><![CDATA[Vue de Résultat Par Défaut]]></language>
     </name>
   </property>
-  <property id="saveforall" index="true" type="boolean" internalfield="true" editable="true">
+  <property id="saveforall" index="true" editable="true" datatype="boolean" internalfield="true">
     <name>
       <language id="en"><![CDATA[Save For All Users]]></language>
       <language id="de"><![CDATA[Für alle Benutzer speichern]]></language>
@@ -193,7 +193,7 @@
       <language id="es"><![CDATA[Desactivar las notificaciones de chat]]></language>
     </name>
   </property>
-  <property id="lastviewedapp" index="true" internalfield="true" editable="true">
+  <property id="lastviewedapp" index="true" editable="true" internalfield="true">
     <name>
       <language id="en"><![CDATA[Last Viewed Application]]></language>
       <language id="de"><![CDATA[Zuletzt angezeigte Anwendung]]></language>
@@ -211,7 +211,7 @@
     </name>
   </property>
   <!-- These are here in case they need to be overriden. Not prefered -->
-  <property id="screenname" index="true" stored="true" keyword="true" editable="true">
+  <property id="screenname" index="true" keyword="true" editable="true" stored="true">
     <name>
       <language id="en"><![CDATA[Screen Name]]></language>
       <language id="de"><![CDATA[Benutzername]]></language>
@@ -219,7 +219,7 @@
       <language id="es"><![CDATA[Nombre de usuario]]></language>
     </name>
   </property>
-  <property id="firstName" index="true" stored="true" keyword="true" editable="true">
+  <property id="firstName" index="true" keyword="true" editable="true" stored="true">
     <name>
       <language id="en"><![CDATA[First Name]]></language>
       <language id="de"><![CDATA[Vorname]]></language>
@@ -227,7 +227,7 @@
       <language id="es"><![CDATA[Nombre]]></language>
     </name>
   </property>
-  <property id="lastName" index="true" stored="true" keyword="true" editable="true">
+  <property id="lastName" index="true" keyword="true" editable="true" stored="true">
     <name>
       <language id="en"><![CDATA[Last Name]]></language>
       <language id="de"><![CDATA[Nachname]]></language>
@@ -253,7 +253,7 @@
       <language id="es"><![CDATA[Foto de perfil]]></language>
     </name>
   </property>
-  <property id="usercollection" index="true" stored="true" editable="false">
+  <property id="usercollection" index="true" editable="false" stored="true">
     <name>
       <language id="en"><![CDATA[User Colletion]]></language>
       <language id="de"><![CDATA[Benutzersammlung]]></language>
@@ -261,7 +261,7 @@
       <language id="es"><![CDATA[Colección de usuarios]]></language>
     </name>
   </property>
-  <property id="sidebarcomponent" index="true" deleted="false" editable="true" stored="true">
+  <property id="sidebarcomponent" index="true" editable="true" stored="true" deleted="false">
     <name>
       <language id="en"><![CDATA[Sidebar Component]]></language>
       <language id="de"><![CDATA[Sidebar-Komponente]]></language>
@@ -269,7 +269,7 @@
       <language id="es"><![CDATA[Componente de barra lateral]]></language>
     </name>
   </property>
-  <property id="defaultmodule" index="true" deleted="false" editable="true" stored="true">
+  <property id="defaultmodule" index="true" editable="true" stored="true" deleted="false">
     <name>
       <language id="en"><![CDATA[Default Module]]></language>
       <language id="de"><![CDATA[Standardmodul]]></language>
@@ -277,7 +277,7 @@
       <language id="es"><![CDATA[Módulo predeterminado]]></language>
     </name>
   </property>
-  <property id="mainsearchmodule" index="true" deleted="false" editable="true" stored="true">
+  <property id="mainsearchmodule" index="true" editable="true" stored="true" deleted="false">
     <name>
       <language id="en"><![CDATA[Main Search Module]]></language>
       <language id="de"><![CDATA[Hauptsuchmodul]]></language>
@@ -293,7 +293,7 @@
       <language id="es"><![CDATA[Espacio de trabajo]]></language>
     </name>
   </property>
-  <property id="dataconsent" type="boolean" editable="true" index="true" stored="true">
+  <property id="dataconsent" index="true" editable="true" datatype="boolean" stored="true">
     <name>
       <language id="en"><![CDATA[Data Consent]]></language>
       <language id="de"><![CDATA[Datenschutz]]></language>

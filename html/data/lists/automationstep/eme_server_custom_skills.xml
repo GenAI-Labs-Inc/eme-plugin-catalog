@@ -1,0 +1,42 @@
+<records>
+
+  <!-- In chat: confirm, welcome, then read the request. MCP tool calls skip these and queue their own job -->
+  <data id="eme_server_custom_skills_confirm" aiskill="renderLocalTemplateSkill" automationscenario="eme_server_custom_skills" enabled="true" processingmessage="Loading">
+    <name>
+      <language id="en"><![CDATA[Run Custom Skill Confirmation]]></language>
+    </name>
+  </data>
+
+   <data id="eme_server_custom_skills_user_request" aiskill="openCodeUserRequestSkill" automationscenario="eme_server_custom_skills" enabled="true" agenttype="eventagent" processingmessage="Reading Request" runafter="eme_server_custom_skills_confirm">
+    <name>
+      <![CDATA[Create User Request]]>
+    </name>
+  </data>
+
+    <data id="eme_server_custom_skills_run" aiskill="openCodeRunnerSkill" automationscenario="eme_server_custom_skills" enabled="true" agenttype="eventagent" processingmessage="Running Command" runafter="eme_server_custom_skills_user_request">
+        <name>
+           <![CDATA[Open Code Runner]]>
+        </name>
+     </data>
+
+   <data id="eme_server_custom_skills_status" aiskill="openCodeStatusSkill" automationscenario="eme_server_custom_skills" enabled="true" agenttype="eventagent" processingmessage="Render Job Status" runafter="eme_server_custom_skills_run" >
+       <name>
+          <![CDATA[Render Open Code Status]]>
+       </name>
+    </data>
+
+
+
+    <data id="eme_server_custom_skills_approve" aiskill="openCodeApproveSkill" automationscenario="eme_server_custom_skills" enabled="true" agenttype="eventagent" processingmessage="Sending Approval" >
+        <name>
+           <![CDATA[Open Code Approve]]>
+        </name>
+     </data>
+
+    <data id="eme_server_custom_skills_answer" aiskill="openCodeAnswerSkill" automationscenario="eme_server_custom_skills" enabled="true" agenttype="eventagent" processingmessage="Sending Answer">
+        <name>
+           <![CDATA[Open Code Answer]]>
+        </name>
+     </data>
+
+</records>

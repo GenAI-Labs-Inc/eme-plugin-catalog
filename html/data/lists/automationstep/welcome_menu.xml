@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- EME Server and Entity Chat open with these right away. Each menu item runs <scenario>_confirm -->
+<records>
+
+  <data id="eme_server_welcome_menu_welcome" aiskill="welcomeMenuSkill" automationscenario="eme_server_welcome_menu" enabled="true" agenttype="eventagent" processingmessage="Welcome">
+    <name>
+      <![CDATA[Welcome Menu]]>
+    </name>
+  </data>
+
+  <data id="entity_chat_welcome_menu_welcome" aiskill="welcomeMenuSkill" automationscenario="entity_chat_welcome_menu" enabled="true" agenttype="eventagent" processingmessage="Welcome">
+    <name>
+      <![CDATA[Welcome Menu]]>
+    </name>
+  </data>
+
+</records>

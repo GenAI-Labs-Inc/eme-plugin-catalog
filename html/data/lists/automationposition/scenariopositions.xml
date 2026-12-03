@@ -1,84 +1,106 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<root> 
-  <data id="asset_processing" posx="998.407787011291" posy="1830.12193535934"> 
-    <name/> 
-  </data>  
-  <data id="chat_smartcreator" posx="2439.98096623442" posy="2504.12229116623"> 
-    <name/> 
-  </data>  
-  <data id="chat_searching" posx="2135.94612925181" posy="2579.36207415973"> 
-    <name/> 
-  </data>  
-  <data id="chat_questions" posx="1825.34060168908" posy="2585.04384804201"> 
-    <name/> 
-  </data>  
-  <data id="email" posx="1050.84571051792" posy="2404.04697475551"> 
-    <name/> 
-  </data>  
-  <data id="goals_manager" posx="918.535658820856" posy="2441.41284253311">
+<root>
+  <data id="communication_tools" posx="732.0" posy="462.0">
     <name/>
   </data>
-  <data id="asset_hotfolder_scanning" posx="899.518509183412" posy="1605.16408239788"> 
-    <name/> 
-  </data>  
-  <data id="publishing" posx="1800.61496350038" posy="1683.96362927492"> 
-    <name/> 
-  </data>  
-  <data id="informatics_translate" posx="1364.17331534985" posy="1615.38093504325"> 
-    <name/> 
-  </data>  
-  <data id="smartcreator_publish" posx="2719.5994438544" posy="1665.29947500066"> 
-    <name/> 
-  </data>  
-  <data id="informatics" posx="1252.48448145191" posy="1895.29363039042"> 
-    <name/> 
-  </data>  
-  <data id="image_creation" posx="2159.7368085286" posy="1577.00033284692"> 
+  <data id="billing" posx="368.7" posy="680.0">
     <name/>
   </data>
-    <data id="smartcreator_auto_entitytutorial" posx="2306.89250971914" posy="1759.45600619085"> 
-    <name/> 
-  </data>  
-  <data id="smartcreator_auto_entityarticle" posx="2534.21349146754" posy="1883.46334637643"> 
-    <name/> 
-  </data>  
-  <data id="customerservicelabel" posx="1004.6960380563" posy="2112.52506882486">
+  <data id="email" posx="507.5" posy="871.0">
     <name/>
   </data>
-  <data id="publishlabel" posx="1789.39470487615" posy="1448.11673081694">
+  <data id="publishing" posx="732.0" posy="944.0">
     <name/>
   </data>
-  <data id="contentcreationlabel" posx="2404.47372800617" posy="1406.52646615453">
+  <data id="content_creation_tools" posx="1640.0" posy="462.0">
     <name/>
   </data>
-  <data id="chatlabel" posx="1784.15159952194" posy="1982.60452174756">
+  <data id="image_creation" posx="1357.3" posy="679.1">
     <name/>
   </data>
-  <data id="importinglabel" posx="1141.10338164251" posy="1428.95120772947">
+  <data id="smartcreator_auto_entityarticle" posx="1522.9" posy="844.7">
     <name/>
   </data>
-  
-
-  <data id="chat_detection" posx="1354.75171845458" posy="2243.19459553044">
+  <data id="smartcreator_auto_entitytutorial" posx="1757.1" posy="844.7">
     <name/>
   </data>
-
-  <data id="agentorchestrator" posx="1642.670220775686" posy="2376.375868054568">
+  <data id="smartcreator_publish" posx="1922.7" posy="679.1">
     <name/>
   </data>
-
-
-  <data id="chat_opencode" posx="1473.2050237549765" posy="2555.133542342118">
+  <data id="eme_server" posx="2548.0" posy="462.0">
     <name/>
   </data>
-
-
-  <data id="emechat_goal_manager" posx="2724.65331364985" posy="2341.59799016255">
+  <data id="eme_server_welcome_menu" posx="2184.7" posy="680.0">
     <name/>
   </data>
-  
-
-
-  
+  <data id="eme_server_questions" posx="2323.5" posy="871.0">
+    <name/>
+  </data>
+  <data id="eme_server_tutor" posx="2548.0" posy="944.0">
+    <name/>
+  </data>
+  <data id="eme_server_search_media" posx="2772.5" posy="871.0">
+    <name/>
+  </data>
+  <data id="eme_server_custom_skills" posx="2911.3" posy="680.0">
+    <name/>
+  </data>
+  <data id="entity_chat" posx="579.0" posy="1264.0">
+    <name/>
+  </data>
+  <data id="entity_chat_welcome_menu" posx="57.4" posy="1483.0">
+    <name/>
+  </data>
+  <data id="entity_chat_custom_skills" posx="160.7" posy="1697.6">
+    <name/>
+  </data>
+  <data id="entity_chat_image_creator" posx="346.9" posy="1846.0">
+    <name/>
+  </data>
+  <data id="entity_chat_questions" posx="579.0" posy="1899.0">
+    <name/>
+  </data>
+  <data id="entity_chat_search" posx="811.1" posy="1846.0">
+    <name/>
+  </data>
+  <data id="entity_chat_smart_creator" posx="997.3" posy="1697.6">
+    <name/>
+  </data>
+  <data id="entity_chat_create_event" posx="1100.6" posy="1483.0">
+    <name/>
+  </data>
+  <data id="team_chat" posx="1716.0" posy="1264.0">
+    <name/>
+  </data>
+  <data id="team_chat_monitor" posx="1352.7" posy="1482.0">
+    <name/>
+  </data>
+  <data id="team_chat_custom_skills" posx="1491.5" posy="1673.0">
+    <name/>
+  </data>
+  <data id="team_chat_questions" posx="1716.0" posy="1746.0">
+    <name/>
+  </data>
+  <data id="team_chat_create_goals" posx="1940.5" posy="1673.0">
+    <name/>
+  </data>
+  <data id="team_chat_goal_tasks" posx="2079.3" posy="1482.0">
+    <name/>
+  </data>
+  <data id="file_management_tools" posx="2209.0" posy="2219.0">
+    <name/>
+  </data>
+  <data id="informatics" posx="1926.3" posy="2436.1">
+    <name/>
+  </data>
+  <data id="informatics_translate" posx="2091.9" posy="2601.7">
+    <name/>
+  </data>
+  <data id="asset_hotfolder_scanning" posx="2326.1" posy="2601.7">
+    <name/>
+  </data>
+  <data id="asset_processing" posx="2491.7" posy="2436.1">
+    <name/>
+  </data>
 </root>

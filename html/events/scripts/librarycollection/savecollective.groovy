@@ -59,23 +59,15 @@ public void init()
 	
 	collectionsearcher.saveData(collection);
 	
-	BaseSearcher colectivesearcher = mediaArchive.getSearcher("collectiveproject");
-	Data newproject = colectivesearcher.query().exact("parentcollectionid",collection.getId()).orgroup("name","Public|General").searchOne();
-	if( newproject == null)
-	{
-		newproject = colectivesearcher.createNewData();
-		newproject.setName("Public");
-		newproject.setValue("parentcollectionid",collection.getId());
-		colectivesearcher.saveData( newproject );
-	}
 	context.putPageValue("librarycol",collection);
 	context.putPageValue("library",collection.getLibrary());
 	
 	//Redirect
 	String url = collection.get("urlname");
-	if( url != null)
+	String redirecttoproject = (String) context.findValue("redirecttoproject");
+	if( url != null && redirecttoproject == "true")
 	{
-		//context.redirect("/" + url);
+		context.redirect("/" + url);
 	}
 	
 }
