@@ -148,4 +148,16 @@
     </name>
   </property>
 
+  <property id="opencodesessionid" index="true" stored="true" editable="true" note="OpenCode session saved for daily reuse by repeating jobs" indextype="not_analyzed">
+    <name>
+      <language id="en">OpenCode Session</language>
+    </name>
+  </property>
+
+  <property id="opencodesessiondate" datatype="date" index="true" stored="true" editable="true" note="Day the saved OpenCode session was created">
+    <name>
+      <language id="en">OpenCode Session Date</language>
+    </name>
+  </property>
+
 </properties>

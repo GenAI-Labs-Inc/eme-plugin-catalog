@@ -112,4 +112,10 @@
     </name>
   </property>
 
+  <property id="sessionreuse" index="true" stored="true" editable="true" note="Keep one opencode session per day for repeating runs (daily)">
+    <name>
+      <language id="en">Session Reuse</language>
+    </name>
+  </property>
+
 </properties>
