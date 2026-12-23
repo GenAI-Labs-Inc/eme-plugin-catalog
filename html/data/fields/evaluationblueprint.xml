@@ -19,6 +19,8 @@
   <property id="retakewaithours" index="true" stored="true" editable="false" type="number" datatype="number"><name><language id="en">Wait between attempts (hours)</language><language id="es">Espera entre intentos (horas)</language></name></property>
   <property id="maxattempts" index="true" stored="true" editable="false" type="number" datatype="number"><name><language id="en">Max attempts</language><language id="es">Máximo de intentos</language></name></property>
   <property id="requirelearncomplete" index="true" stored="true" editable="false" type="boolean" datatype="boolean"><name><language id="en">Requires Learn complete</language><language id="es">Requiere Aprender completado</language></name></property>
+  <property id="unlockmode" index="true" stored="true" editable="false" keyword="true"><name><language id="en">Unlock by answers (none | count | percent)</language><language id="es">Habilitar por respuestas (none | count | percent)</language></name></property>
+  <property id="unlockvalue" index="true" stored="true" editable="false" type="number" datatype="number"><name><language id="en">Unlock value</language><language id="es">Valor para habilitar</language></name></property>
   <property id="user" index="true" stored="true" editable="false" type="list" listid="user"><name><language id="en">Changed by</language><language id="es">Cambiado por</language></name></property>
   <property id="datecreated" index="true" stored="true" editable="false" type="date"><name><language id="en">Created</language><language id="es">Creado</language></name></property>
 </properties>
